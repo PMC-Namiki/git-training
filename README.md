@@ -3,4 +3,4 @@
 	- featureA
 	- fixB
 	- featureC
-	- featureA
+	- featureD
